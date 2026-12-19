@@ -100,10 +100,10 @@ status = "Learning &amp; Building"</code></pre><p>Building intelligent, secure a
 </p><div align="center"><table align="center">
 <tr>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./sentinel-dark.svg"><img width="100%" src="./sentinel-light.svg" alt="SentinelAI &amp; ServerRoamer"></picture><h3>SentinelAI &amp; ServerRoamer</h3><p><code>Unified project</code></p><a href="https://github.com/vedikakhochare/SentinelAI-and-ServerRoamer">Browse repository</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./sentinel-dark.svg"><img width="100%" src="./sentinel-light.svg" alt="SentinelAI &amp; ServerRoamer"></picture><h3>SentinelAI &amp; ServerRoamer</h3><a href="https://github.com/vedikakhochare/SentinelAI-and-ServerRoamer">Browse repository</a>
 </td>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./log-analyser-dark.svg"><img width="100%" src="./log-analyser-light.svg" alt="AI Log Analyser"></picture><h3>AI Log Analyser</h3><p>LLM-based Windows Event Log analysis.</p><a href="https://github.com/vedikakhochare/Log-Analyser-final">Browse repository</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./log-analyser-dark.svg"><img width="100%" src="./log-analyser-light.svg" alt="AI Log Analyser"></picture><h3>AI Log Analyser</h3><a href="https://github.com/vedikakhochare/Log-Analyser-final">Browse repository</a>
 </td>
 </tr>
 <tr>
