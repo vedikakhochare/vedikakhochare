@@ -42,25 +42,27 @@ status = "Learning &amp; Building"</code></pre><p>Building intelligent, secure a
 <td align="center">AI &amp; Data Science</td>
 </tr>
 </tbody>
-</table></div><p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./section-2-dark.svg"><img width="100%" src="./section-2-light.svg" alt="Professional Journey"></picture>
-</p><div align="center"><table align="center">
+</table></div><div align="center">
+<table width="100%" align="center">
+<tr><td colspan="3" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./section-2-dark.svg"><img width="900" src="./section-2-light.svg" alt="Professional Journey"></picture></td></tr>
 <tr>
-<td align="center" valign="top" width="10%"><h2>01</h2></td>
-<td valign="top" align="left"><h3>AI &amp; Cybersecurity Intern</h3><strong>Cyber Secured India</strong><br><code>Dec 2025 – Mar 2026</code>
-</td>
+<td width="10%" align="center" valign="middle"><strong>01</strong></td>
+<td width="80%" align="center" valign="middle"><strong>AI &amp; Cybersecurity Intern</strong><br>Cyber Secured India<br><code>Dec 2025 – Mar 2026</code></td>
+<td width="10%" align="center">&nbsp;</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="10%"><h2>02</h2></td>
-<td valign="top" align="left"><h3>Gen AI &amp; Agentic AI Intern</h3><strong>Claidroid Technologies OY</strong><br><code>Dec 2025 – Jan 2026</code>
-</td>
+<td width="10%" align="center" valign="middle"><strong>02</strong></td>
+<td width="80%" align="center" valign="middle"><strong>Gen AI &amp; Agentic AI Intern</strong><br>Claidroid Technologies OY<br><code>Dec 2025 – Jan 2026</code></td>
+<td width="10%" align="center">&nbsp;</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="10%"><h2>03</h2></td>
-<td valign="top" align="left"><h3>App Development Intern</h3><strong>Society for Data Science</strong><br><code>Dec 2024 – Jun 2025</code>
-</td>
+<td width="10%" align="center" valign="middle"><strong>03</strong></td>
+<td width="80%" align="center" valign="middle"><strong>App Development Intern</strong><br>Society for Data Science<br><code>Dec 2024 – Jun 2025</code></td>
+<td width="10%" align="center">&nbsp;</td>
 </tr>
-</table></div><p align="center">
+</table>
+</div>
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-3-dark.svg"><img width="100%" src="./section-3-light.svg" alt="My Technical Arsenal"></picture>
 </p><div align="center"><table align="center">
 <tr>
