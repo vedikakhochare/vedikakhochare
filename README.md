@@ -146,7 +146,11 @@ status = "Learning &amp; Building"</code></pre>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vedikakhochare&amp;bg_color=0D1117&amp;color=A5B4FC&amp;line=818CF8&amp;hide_border=true"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vedikakhochare&amp;bg_color=FFF8FB&amp;color=A63D70&amp;line=D478A5&amp;hide_border=true" alt="Activity graph"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-dark.svg"><img width="100%" src="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-light.svg" alt="Contribution snake"></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-light.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-light.svg" alt="Contribution Snake Animation">
+</picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-8-dark.svg"><img width="100%" src="./section-8-light.svg" alt="Let&#x27;s Build Something Meaningful"></picture>
