@@ -1,22 +1,16 @@
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg"><img width="100%" src="./banner-light.svg" alt="Vedika Khochare"></picture>
-</p>
-<p align="center">
+</p><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1000&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Intelligent+Solutions;Exploring+Generative+AI;Learning.+Building.+Evolving.&amp;color=A5B4FC"><img  src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;pause=1000&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Intelligent+Solutions;Exploring+Generative+AI;Learning.+Building.+Evolving.&amp;color=A63D70" alt="Animated introduction"></picture>
-</p>
-<p align="center">
+</p><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OPEN_TO_OPPORTUNITIES-312E81?style=for-the-badge"><img  src="https://img.shields.io/badge/OPEN_TO_OPPORTUNITIES-A63D70?style=for-the-badge" alt="Open to opportunities"></picture>
-</p>
-<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=vedikakhochare&amp;color=818CF8"><img  src="https://komarev.com/ghpvc/?username=vedikakhochare&amp;color=D478A5" alt="Profile views"></picture>
-</p>
-<p align="center">
+</p><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-1-dark.svg"><img width="100%" src="./section-1-light.svg" alt="Behind the Code"></picture>
-</p>
-<table>
+</p><table>
 <tr>
 <td width="60%" valign="top">
-<pre><code>class Developer:
+<pre><code class="language-python">class Developer:
     name = "Vedika Khochare"
     degree = "B.Tech in AI &amp; Data Science"
     cgpa = 9.3interests = [
@@ -30,7 +24,7 @@ status = "Learning &amp; Building"</code></pre>
 <p>Building intelligent, secure and data-driven solutions. Open to internships and technical collaborations.</p>
 </td>
 <td width="40%" align="center" valign="middle">
-<img alt="Coding" width="350" src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif">
+<img alt="Coding" width="280" src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif">
 </td>
 </tr>
 </table><table>
@@ -48,35 +42,42 @@ status = "Learning &amp; Building"</code></pre>
 <td align="center">AI &amp; Data Science</td>
 </tr>
 </tbody>
-</table>
-<p align="center">
+</table><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-2-dark.svg"><img width="100%" src="./section-2-light.svg" alt="Professional Journey"></picture>
-</p>
-<h3>AI &amp; Cybersecurity Intern — Cyber Secured India</h3>
-<p><code>Dec 2025 – Mar 2026</code></p>
+</p><table>
+<tr>
+<td align="center" valign="top" width="10%"><h2>01</h2></td>
+<td valign="top"><h3>AI &amp; Cybersecurity Intern</h3><strong>Cyber Secured India</strong><br><code>Dec 2025 – Mar 2026</code>
 <ul>
 <li>Developed chatbot features and an LLM-based Windows Event Log Analyzer interpreting 2,000+ logs.</li>
 <li>Conducted vulnerability assessments.</li>
 </ul>
-<h3>Gen AI &amp; Agentic AI Intern — Claidroid Technologies OY</h3>
-<p><code>Dec 2025 – Jan 2026</code></p>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="10%"><h2>02</h2></td>
+<td valign="top"><h3>Gen AI &amp; Agentic AI Intern</h3><strong>Claidroid Technologies OY</strong><br><code>Dec 2025 – Jan 2026</code>
 <ul>
 <li>Developed an admission assistant chatbot using Phi-3 and Ollama.</li>
 <li>Designed prompt workflows and local inference pipelines.</li>
 </ul>
-<h3>App Development Intern — Society for Data Science</h3>
-<p><code>Dec 2024 – Jun 2025</code></p>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="10%"><h2>03</h2></td>
+<td valign="top"><h3>App Development Intern</h3><strong>Society for Data Science</strong><br><code>Dec 2024 – Jun 2025</code>
 <ul>
 <li>Developed a full-stack module with real-time synchronization, improving data retrieval by 40%.</li>
 <li>Integrated Firebase Authentication.</li>
 </ul>
-<p align="center">
+</td>
+</tr>
+</table><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-3-dark.svg"><img width="100%" src="./section-3-light.svg" alt="My Technical Arsenal"></picture>
-</p>
-<table>
+</p><table>
 <tr>
 <td width="50%" align="center" valign="top"><h3>Programming</h3><p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-312E81?style=flat-square"><img  src="https://img.shields.io/badge/Python-A63D70?style=flat-square" alt="Python"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Java-312E81?style=flat-square"><img  src="https://img.shields.io/badge/Java-A63D70?style=flat-square" alt="Java"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C-312E81?style=flat-square"><img  src="https://img.shields.io/badge/C-A63D70?style=flat-square" alt="C"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C++-312E81?style=flat-square"><img  src="https://img.shields.io/badge/C++-A63D70?style=flat-square" alt="C++"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-312E81?style=flat-square"><img  src="https://img.shields.io/badge/JavaScript-A63D70?style=flat-square" alt="JavaScript"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Dart-312E81?style=flat-square"><img  src="https://img.shields.io/badge/Dart-A63D70?style=flat-square" alt="Dart"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-312E81?style=flat-square"><img  src="https://img.shields.io/badge/Python-A63D70?style=flat-square" alt="Python"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Java-312E81?style=flat-square"><img  src="https://img.shields.io/badge/Java-A63D70?style=flat-square" alt="Java"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C-312E81?style=flat-square"><img  src="https://img.shields.io/badge/C-A63D70?style=flat-square" alt="C"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%2B%2B-312E81?style=flat-square"><img  src="https://img.shields.io/badge/C%2B%2B-A63D70?style=flat-square" alt="C++"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-312E81?style=flat-square"><img  src="https://img.shields.io/badge/JavaScript-A63D70?style=flat-square" alt="JavaScript"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Dart-312E81?style=flat-square"><img  src="https://img.shields.io/badge/Dart-A63D70?style=flat-square" alt="Dart"></picture>
 </p></td>
 <td width="50%" align="center" valign="top"><h3>AI &amp; ML</h3><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Ollama-312E81?style=flat-square"><img  src="https://img.shields.io/badge/Ollama-A63D70?style=flat-square" alt="Ollama"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NumPy-312E81?style=flat-square"><img  src="https://img.shields.io/badge/NumPy-A63D70?style=flat-square" alt="NumPy"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pandas-312E81?style=flat-square"><img  src="https://img.shields.io/badge/Pandas-A63D70?style=flat-square" alt="Pandas"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/scikit--learn-312E81?style=flat-square"><img  src="https://img.shields.io/badge/scikit--learn-A63D70?style=flat-square" alt="scikit-learn"></picture>
@@ -100,63 +101,50 @@ status = "Learning &amp; Building"</code></pre>
 </tr>
 </table><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-4-dark.svg"><img width="100%" src="./section-4-light.svg" alt="Beyond the Classroom"></picture>
-</p>
-<ul>
-<li><strong>Academic Excellence:</strong> Letters of Appreciation for securing a 10 pointer in semesters 4 and 5.</li>
-<li><strong>Hackathons &amp; Competitions:</strong> Participated in technical competitions and collaborative problem-solving.</li>
-<li><strong>IET:</strong> Contributed to creative content, visual communication and promotional initiatives.</li>
-</ul>
-<p align="center">
+</p><table>
+<tr><td align="center" width="12%">🏅</td><td><strong>Academic Excellence</strong><br>Letters of Appreciation for securing a 10 pointer in semesters 4 and 5.</td></tr>
+<tr><td align="center">🏆</td><td><strong>Hackathons &amp; Competitions</strong><br>Participated in technical competitions and collaborative problem-solving.</td></tr>
+<tr><td align="center">🎨</td><td><strong>Creative Experience · IET</strong><br>Contributed to creative content, visual communication and promotional initiatives.</td></tr>
+</table><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-5-dark.svg"><img width="100%" src="./section-5-light.svg" alt="From Ideas to Reality"></picture>
-</p>
-<table>
+</p><table>
 <tr>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./sentinel-dark.svg"><img width="100%" src="./sentinel-light.svg" alt="SentinelAI &amp; ServerRoamer"></picture><br><b>SentinelAI &amp; ServerRoamer</b><br><a href="https://github.com/vedikakhochare?tab=repositories">Browse repositories</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./sentinel-dark.svg"><img width="100%" src="./sentinel-light.svg" alt="SentinelAI &amp; ServerRoamer"></picture><h3>SentinelAI &amp; ServerRoamer</h3><p><code>Unified project</code></p><a href="https://github.com/vedikakhochare?tab=repositories">Browse repositories</a>
 </td>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./log-analyser-dark.svg"><img width="100%" src="./log-analyser-light.svg" alt="AI Log Analyser"></picture><br><b>AI Log Analyser</b><br>LLM-based Windows Event Log analysis.<br><a href="https://github.com/vedikakhochare?tab=repositories">Browse repositories</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./log-analyser-dark.svg"><img width="100%" src="./log-analyser-light.svg" alt="AI Log Analyser"></picture><h3>AI Log Analyser</h3><p>LLM-based Windows Event Log analysis.</p><a href="https://github.com/vedikakhochare?tab=repositories">Browse repositories</a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./bankpulse-dark.svg"><img width="100%" src="./bankpulse-light.svg" alt="BankPulse"></picture><br><b>BankPulse</b><br><a href="https://github.com/vedikakhochare?tab=repositories">Browse repositories</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./bankpulse-dark.svg"><img width="100%" src="./bankpulse-light.svg" alt="BankPulse"></picture><h3>BankPulse</h3><a href="https://github.com/vedikakhochare?tab=repositories">Browse repositories</a>
 </td>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./vibecheck-dark.svg"><img width="100%" src="./vibecheck-light.svg" alt="VibeCheck"></picture><br><b>VibeCheck</b><br><a href="https://github.com/vedikakhochare?tab=repositories">Browse repositories</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./vibecheck-dark.svg"><img width="100%" src="./vibecheck-light.svg" alt="VibeCheck"></picture><h3>VibeCheck</h3><a href="https://github.com/vedikakhochare?tab=repositories">Browse repositories</a>
 </td>
 </tr>
-</table>
-<p align="center">
+</table><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-6-dark.svg"><img width="100%" src="./section-6-light.svg" alt="GitHub by the Numbers"></picture>
-</p>
-<p align="center">
+</p><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vedikakhochare&amp;show_icons=true&amp;bg_color=0D1117&amp;title_color=A5B4FC&amp;text_color=E0E7FF&amp;icon_color=818CF8"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=vedikakhochare&amp;show_icons=true&amp;bg_color=FFF8FB&amp;title_color=A63D70&amp;text_color=54243E&amp;icon_color=D478A5" alt="GitHub stats"></picture>
-</p>
-<p align="center">
+</p><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vedikakhochare&amp;layout=compact&amp;bg_color=0D1117&amp;title_color=A5B4FC&amp;text_color=E0E7FF&amp;icon_color=818CF8"><img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedikakhochare&amp;layout=compact&amp;bg_color=FFF8FB&amp;title_color=A63D70&amp;text_color=54243E&amp;icon_color=D478A5" alt="Top languages"></picture>
-</p>
-<p align="center">
+</p><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vedikakhochare&amp;theme=dark&amp;ring=A5B4FC&amp;fire=A5B4FC"><img width="75%" src="https://streak-stats.demolab.com?user=vedikakhochare&amp;background=FFF8FB&amp;ring=A63D70&amp;fire=D478A5" alt="GitHub streak"></picture>
-</p>
-<p align="center">
+</p><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-7-dark.svg"><img width="100%" src="./section-7-light.svg" alt="Code in Motion"></picture>
-</p>
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vedikakhochare&amp;bg_color=0D1117&amp;color=A5B4FC&amp;line=818CF8&amp;hide_border=true"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vedikakhochare&amp;bg_color=FFF8FB&amp;color=A63D70&amp;line=D478A5&amp;hide_border=true" alt="Activity graph"></picture>
-</p>
-<p align="center">
+</p><p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-light.svg">
   <img width="100%" src="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-light.svg" alt="Contribution Snake Animation">
 </picture>
-</p>
-<p align="center">
+</p><p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./section-8-dark.svg"><img width="100%" src="./section-8-light.svg" alt="Let&#x27;s Build Something Meaningful"></picture>
-</p>
-<p>Open to internships, collaborations and innovative AI &amp; Data Science projects.<br>
-<a href="https://github.com/vedikakhochare">GitHub</a><br></p>
+</p><p align="center">Open to internships, collaborations and innovative AI &amp; Data Science projects.</p>
+<p align="center"><a href="https://github.com/vedikakhochare"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&amp;logo=github"><img src="https://img.shields.io/badge/GitHub-A63D70?style=for-the-badge&amp;logo=github" alt="GitHub"></picture></a></p>
+<p align="center"><em>From ideas to algorithms, from algorithms to impact.</em></p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./footer-dark.svg"><img width="100%" src="./footer-light.svg" alt="Learn · Build · Innovate"></picture>
 </p>
