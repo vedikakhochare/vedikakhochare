@@ -48,28 +48,16 @@ status = "Learning &amp; Building"</code></pre><p>Building intelligent, secure a
 <tr>
 <td align="center" valign="top" width="10%"><h2>01</h2></td>
 <td valign="top" align="left"><h3>AI &amp; Cybersecurity Intern</h3><strong>Cyber Secured India</strong><br><code>Dec 2025 – Mar 2026</code>
-<ul>
-<li>Developed chatbot features and an LLM-based Windows Event Log Analyzer interpreting 2,000+ logs.</li>
-<li>Conducted vulnerability assessments.</li>
-</ul>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="10%"><h2>02</h2></td>
 <td valign="top" align="left"><h3>Gen AI &amp; Agentic AI Intern</h3><strong>Claidroid Technologies OY</strong><br><code>Dec 2025 – Jan 2026</code>
-<ul>
-<li>Developed an admission assistant chatbot using Phi-3 and Ollama.</li>
-<li>Designed prompt workflows and local inference pipelines.</li>
-</ul>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="10%"><h2>03</h2></td>
 <td valign="top" align="left"><h3>App Development Intern</h3><strong>Society for Data Science</strong><br><code>Dec 2024 – Jun 2025</code>
-<ul>
-<li>Developed a full-stack module with real-time synchronization, improving data retrieval by 40%.</li>
-<li>Integrated Firebase Authentication.</li>
-</ul>
 </td>
 </tr>
 </table></div><p align="center">
