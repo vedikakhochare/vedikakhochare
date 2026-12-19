@@ -13,7 +13,8 @@
 <pre><code class="language-python">class Developer:
     name = "Vedika Khochare"
     degree = "B.Tech in AI &amp; Data Science"
-    cgpa = 9.3interests = [
+    cgpa = 9.3
+    interests = [
     "Artificial Intelligence",
     "Data Science",
     "Data Analysis",
