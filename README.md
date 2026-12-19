@@ -14,9 +14,10 @@
     name = "Vedika Khochare"
     degree = "B.Tech in AI &amp; Data Science"
     cgpa = 9.3interests = [
-    "Generative AI",
-    "Agentic AI",
+    "Artificial Intelligence",
     "Data Science",
+    "Data Analysis",
+    "Data Engineering",
     "Cybersecurity"
 ]
 status = "Learning &amp; Building"</code></pre>
@@ -38,7 +39,7 @@ status = "Learning &amp; Building"</code></pre>
 <tbody>
 <tr>
 <td align="center"><strong>9.3/10</strong></td>
-<td align="center"><strong>3</strong></td>
+<td align="center"><strong>6</strong></td>
 <td align="center">AI &amp; Data Science</td>
 </tr>
 </tbody>
