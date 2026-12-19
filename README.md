@@ -21,9 +21,7 @@
     "Data Engineering",
     "Cybersecurity"
 ]
-status = "Learning &amp; Building"</code></pre>
-
-<p>Building intelligent, secure and data-driven solutions. Open to internships and technical collaborations.</p>
+status = "Learning &amp; Building"</code></pre><p>Building intelligent, secure and data-driven solutions. Open to internships and technical collaborations.</p>
 </td>
 <td width="40%" align="center" valign="middle">
 <img alt="Coding" width="280" src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif">
@@ -112,18 +110,18 @@ status = "Learning &amp; Building"</code></pre>
 </p><div align="center"><table align="center">
 <tr>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./sentinel-dark.svg"><img width="100%" src="./sentinel-light.svg" alt="SentinelAI &amp; ServerRoamer"></picture><h3>SentinelAI &amp; ServerRoamer</h3><p><code>Unified project</code></p><a href="[https://github.com/vedikakhochare?tab=repositories](https://github.com/vedikakhochare/SentinelAI-and-ServerRoamer)">Browse repository</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./sentinel-dark.svg"><img width="100%" src="./sentinel-light.svg" alt="SentinelAI &amp; ServerRoamer"></picture><h3>SentinelAI &amp; ServerRoamer</h3><p><code>Unified project</code></p><a href="https://github.com/vedikakhochare/SentinelAI-and-ServerRoamer">Browse repository</a>
 </td>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./log-analyser-dark.svg"><img width="100%" src="./log-analyser-light.svg" alt="AI Log Analyser"></picture><h3>AI Log Analyser</h3><p>LLM-based Windows Event Log analysis.</p><a href="[https://github.com/vedikakhochare?tab=repositories](https://github.com/vedikakhochare/Log-Analyser-final)">Browse repository</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./log-analyser-dark.svg"><img width="100%" src="./log-analyser-light.svg" alt="AI Log Analyser"></picture><h3>AI Log Analyser</h3><p>LLM-based Windows Event Log analysis.</p><a href="https://github.com/vedikakhochare/Log-Analyser-final">Browse repository</a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./bankpulse-dark.svg"><img width="100%" src="./bankpulse-light.svg" alt="BankPulse"></picture><h3>BankPulse</h3><a href="[https://github.com/vedikakhochare?tab=repositories](https://github.com/vedikakhochare/BankPulse)">Browse repository</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./bankpulse-dark.svg"><img width="100%" src="./bankpulse-light.svg" alt="BankPulse"></picture><h3>BankPulse</h3><a href="https://github.com/vedikakhochare/BankPulse">Browse repository</a>
 </td>
 <td width="50%" align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./vibecheck-dark.svg"><img width="100%" src="./vibecheck-light.svg" alt="VibeCheck"></picture><h3>VibeCheck</h3><a href="[https://github.com/vedikakhochare?tab=repositories](https://github.com/vedikakhochare/VibeCheck-Code-Odyssey)">Browse repository</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./vibecheck-dark.svg"><img width="100%" src="./vibecheck-light.svg" alt="VibeCheck"></picture><h3>VibeCheck</h3><a href="https://github.com/vedikakhochare/VibeCheck-Code-Odyssey">Browse repository</a>
 </td>
 </tr>
 </table></div><p align="center">
