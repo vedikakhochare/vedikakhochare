@@ -1,75 +1,495 @@
-<h1 align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1B5D7A&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Vedika+Khochare" alt="Typing SVG" /></a></h1>
-<h3 align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=000000&width=435&lines=AI+%26+Data+Science+Engineer+;Building+intelligent%2C+secure%2C+data-driven+solutions" alt="Typing SVG" /></a></h3>
 
-<img align="right" alt="Coding" width="400" src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif">
+<!-- ====================================================== -->
+<!--           VEDIKA KHOCHARE | GITHUB PROFILE              -->
+<!--        MIDNIGHT LAVENDER × ROSE QUARTZ                  -->
+<!-- ====================================================== -->
 
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=vedikakhochare&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-<img src="https://visitor-badge.laobi.icu/badge?page_id=vedikakhochare.vedikakhochare" alt="Visitor badge" />
-</p>
+<!-- HEADER -->
 
-- 🎓 B.Tech in **Artificial Intelligence and Data Science** (CGPA: **9.3/10**)
-- 🤖 Currently building **AI-powered tools** across cybersecurity, LLM applications, and full-stack platforms
-- 🔐 Exploring **Cybersecurity & Data Science**
-- 🤝 Looking to collaborate on **projects that align with my interests and skills**
----
+<div align="center">
 
-### 💼 Experience
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:818CF8&height=240&section=header&text=Vedika%20Khochare&fontSize=48&fontColor=E0E7FF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Engineer&descAlignY=55&descSize=18">
+  <img width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF8FB,50:F9C5DC,100:D478A5&height=240&section=header&text=Vedika%20Khochare&fontSize=48&fontColor=54243E&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Engineer&descAlignY=55&descSize=18"
+    alt="Profile Header">
+</picture>
 
-**AI & Cybersecurity Intern** — Cyber Secured India *(Dec 2025 – Mar 2026)*
-- Developed chatbot features and an LLM-based Windows Event Log analyzer, automating interpretation of 2,000+ logs
-- Executed vulnerability assessments and penetration testing using Burp Suite, Nmap, and Metasploit
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=A5B4FC&center=true&vCenter=true&width=700&lines=Building+Intelligent+Solutions;Exploring+Generative+%26+Agentic+AI;Transforming+Data+into+Insights;Learning.+Building.+Evolving.">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=A63D70&center=true&vCenter=true&width=700&lines=Building+Intelligent+Solutions;Exploring+Generative+%26+Agentic+AI;Transforming+Data+into+Insights;Learning.+Building.+Evolving."
+    alt="Typing Introduction">
+</picture>
 
-**Gen AI & Agentic AI Intern** — Claidroid Technologies OY *(Dec 2025 – Jan 2026)*
-- Engineered an Admission Assistant chatbot using Phi-3 and Ollama for context-aware query handling
-- Designed prompt workflows and local inference pipelines for intelligent user interactions
+<br>
 
-**App Development Intern** — Society for Data Science *(Dec 2024 – Jun 2025)*
-- Built and deployed a full-stack web module with real-time database sync, improving data retrieval by 40%
-- Integrated Firebase Authentication for secure user login
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://img.shields.io/badge/AI_%26_DATA_SCIENCE-312E81?style=for-the-badge">
+  <img src="https://img.shields.io/badge/AI_%26_DATA_SCIENCE-A63D70?style=for-the-badge"
+    alt="AI and Data Science">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://img.shields.io/badge/OPEN_TO_OPPORTUNITIES-252040?style=for-the-badge">
+  <img src="https://img.shields.io/badge/OPEN_TO_OPPORTUNITIES-D478A5?style=for-the-badge"
+    alt="Open to Opportunities">
+</picture>
 
-### 🛠️ Languages and Tools
+<br><br>
 
-<p align="left">
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="c++" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="dart" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="firebase" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="supabase" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://www.canva.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="canva" height="24" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://matplotlib.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/scikitlearn" alt="scikit-learn" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hadoop/hadoop-original.svg" alt="hadoop" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="powerbi" height="24" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" alt="excel" height="24" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://ollama.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ollama" alt="ollama" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://streamlit.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/streamlit" alt="streamlit" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-  <a href="https://colab.research.google.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/googlecolab" alt="google colab" width="40" height="40" style="vertical-align:middle;margin-right:8px;"/></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://komarev.com/ghpvc/?username=vedikakhochare&label=PROFILE+VIEWS&color=818CF8&style=flat-square">
+  <img src="https://komarev.com/ghpvc/?username=vedikakhochare&label=PROFILE+VIEWS&color=D478A5&style=flat-square"
+    alt="Profile Views">
+</picture>
+
+<br><br>
+
+<i>Turning data into intelligence. Ideas into impact.</i>
+
+</div>
 
 ---
 
-## 📈 GitHub Stats
+<!-- SECTION 01 : ABOUT ME -->
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vedikakhochare&theme=tokyo-night" alt="Contribution graph" />
-</p>
+## 01 — Behind the Code
 
-<p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=vedikakhochare&theme=sakura-x" alt="GitHub Streak" /></a>
-</p>
+<img align="right" alt="Coding" width="350"
+src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif">
+
+```python
+class Developer:
+
+    name = "Vedika Khochare"
+    degree = "B.Tech in AI & Data Science"
+    cgpa = 9.3
+
+    interests = [
+        "Generative AI",
+        "Agentic AI",
+        "Data Science",
+        "Cybersecurity",
+        "Intelligent Systems"
+    ]
+
+    currently = "Learning & Building"
+
+    def mission(self):
+        return "Technology with purpose."
+```
+
+- Building intelligent, secure and data-driven solutions.
+- Exploring LLMs, AI-powered applications and emerging technologies.
+- Passionate about solving real-world challenges through innovation.
+- Open to internships and meaningful technical collaborations.
+
+<br clear="all">
+
+<div align="center">
+
+| Academic Performance | Professional Experience | Core Domain |
+| :---: | :---: | :---: |
+| **9.3 / 10** | **3 Internships** | **AI & Data Science** |
+
+</div>
+
+---
+
+<!-- SECTION 02 : PROFESSIONAL EXPERIENCE -->
+
+## 02 — Professional Journey
+
+### 01 · AI & Cybersecurity Intern
+
+**Cyber Secured India**  
+`December 2025 — March 2026`
+
+- Developed AI-powered chatbot features and an LLM-based Windows Event Log Analyzer.
+- Enabled intelligent interpretation of over 2,000 event logs.
+- Conducted vulnerability assessments and security testing.
+
+`Artificial Intelligence` `LLMs` `Cybersecurity`
+
+<br>
+
+### 02 · Gen AI & Agentic AI Intern
+
+**Claidroid Technologies OY**  
+`December 2025 — January 2026`
+
+- Developed an AI-powered Admission Assistant chatbot using Phi-3 and Ollama.
+- Designed context-aware prompt workflows and local inference pipelines.
+- Explored generative and agentic AI applications.
+
+`Generative AI` `Agentic AI` `Ollama` `Prompt Engineering`
+
+<br>
+
+### 03 · App Development Intern
+
+**Society for Data Science**  
+`December 2024 — June 2025`
+
+- Developed a full-stack application module with real-time database synchronization.
+- Improved data retrieval efficiency by 40%.
+- Integrated Firebase Authentication for secure user access.
+
+`Full Stack Development` `Firebase` `App Development`
+
+---
+
+<!-- SECTION 03 : TECHNICAL SKILLS -->
+
+## 03 — My Technical Arsenal
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### Programming Languages
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://skillicons.dev/icons?i=python,java,c,cpp,js,dart&theme=dark&perline=6">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,dart&theme=light&perline=6"
+    alt="Programming Languages">
+</picture>
+
+</td>
+<td align="center" width="50%">
+
+### AI & Machine Learning
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://skillicons.dev/icons?i=python,sklearn&theme=dark">
+  <img src="https://skillicons.dev/icons?i=python,sklearn&theme=light"
+    alt="Machine Learning">
+</picture>
+
+<br>
+
+`Ollama` `NumPy` `Pandas`
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+### Web & App Development
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://skillicons.dev/icons?i=html,css,js,flutter&theme=dark">
+  <img src="https://skillicons.dev/icons?i=html,css,js,flutter&theme=light"
+    alt="Web Development">
+</picture>
+
+<br>
+
+`Streamlit`
+
+</td>
+<td align="center">
+
+### Databases & Backend
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://skillicons.dev/icons?i=mysql,firebase,supabase&theme=dark">
+  <img src="https://skillicons.dev/icons?i=mysql,firebase,supabase&theme=light"
+    alt="Databases">
+</picture>
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+### Data Analytics
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square">
+<img src="https://img.shields.io/badge/Hadoop-FFCC00?style=flat-square&logo=apachehadoop&logoColor=black">
+
+</td>
+<td align="center">
+
+### Developer Tools
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=light"
+    alt="Developer Tools">
+</picture>
+
+<br>
+
+`Google Colab` `Canva`
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<!-- SECTION 04 : ACHIEVEMENTS -->
+
+## 04 — Beyond the Classroom
+
+<table>
+<tr>
+<td width="10%" align="center">🏅</td>
+<td>
+
+**Academic Excellence**
+
+Received Letters of Appreciation for securing a perfect
+10 SGPA in semesters 4 and 5.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">🏆</td>
+<td>
+
+**Hackathons & Competitions**
+
+Actively participated in technical hackathons and competitions,
+exploring innovative solutions and collaborative problem-solving.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">🎨</td>
+<td>
+
+**Creative Experience — IET**
+
+Contributed to creative content, visual communication,
+digital storytelling and promotional initiatives.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- SECTION 05 : FEATURED PROJECTS -->
+
+## 05 — From Ideas to Reality
+
+<div align="center">
+
+<i>A curated collection of my projects and technical explorations.</i>
+
+<br><br>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="./assets/sentinel-dark.svg">
+  <img width="100%" src="./assets/sentinel-light.svg"
+    alt="SentinelAI and ServerRoamer">
+</picture>
+
+### SentinelAI & ServerRoamer
+
+`Unified Project`
+
+<!-- Replace with exact repository URL -->
+
+[View Repository](https://github.com/vedikakhochare?tab=repositories)
+
+</td>
+<td width="50%" align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="./assets/log-analyser-dark.svg">
+  <img width="100%" src="./assets/log-analyser-light.svg"
+    alt="AI Log Analyser">
+</picture>
+
+### AI Log Analyser
+
+Intelligent interpretation of Windows Event Logs using LLMs.
+
+`AI` `LLMs` `Log Analysis`
+
+[View Repository](https://github.com/vedikakhochare?tab=repositories)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="./assets/bankpulse-dark.svg">
+  <img width="100%" src="./assets/bankpulse-light.svg"
+    alt="BankPulse">
+</picture>
+
+### BankPulse
+
+`Featured Project`
+
+[View Repository](https://github.com/vedikakhochare?tab=repositories)
+
+</td>
+<td width="50%" align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="./assets/vibecheck-dark.svg">
+  <img width="100%" src="./assets/vibecheck-light.svg"
+    alt="VibeCheck">
+</picture>
+
+### VibeCheck
+
+`Featured Project`
+
+[View Repository](https://github.com/vedikakhochare?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<a href="https://github.com/vedikakhochare?tab=repositories">
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-312E81?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-A63D70?style=for-the-badge&logo=github&logoColor=white"
+    alt="Explore Repositories">
+</picture>
+</a>
+
+</div>
+
+---
+
+<!-- SECTION 06 : GITHUB STATISTICS -->
+
+## 06 — GitHub by the Numbers
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api?username=vedikakhochare&show_icons=true&bg_color=0D1117&title_color=A5B4FC&text_color=E0E7FF&icon_color=818CF8&border_color=37305E&rank_icon=github">
+  <img width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=vedikakhochare&show_icons=true&bg_color=FFF8FB&title_color=A63D70&text_color=54243E&icon_color=D478A5&border_color=EEC9DB&rank_icon=github"
+    alt="GitHub Statistics">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vedikakhochare&layout=compact&bg_color=0D1117&title_color=A5B4FC&text_color=E0E7FF&border_color=37305E">
+  <img width="42%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedikakhochare&layout=compact&bg_color=FFF8FB&title_color=A63D70&text_color=54243E&border_color=EEC9DB"
+    alt="Most Used Languages">
+</picture>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=vedikakhochare&background=0D1117&border=37305E&stroke=818CF8&ring=A5B4FC&fire=C4B5FD&currStreakNum=E0E7FF&sideNums=E0E7FF&currStreakLabel=A5B4FC&sideLabels=A5B4FC&dates=9CA3AF">
+  <img width="75%"
+    src="https://streak-stats.demolab.com?user=vedikakhochare&background=FFF8FB&border=EEC9DB&stroke=D478A5&ring=A63D70&fire=EC83B5&currStreakNum=54243E&sideNums=54243E&currStreakLabel=A63D70&sideLabels=A63D70&dates=92657D"
+    alt="GitHub Streak">
+</picture>
+
+</div>
+
+---
+
+<!-- SECTION 07 : CONTRIBUTION GRAPH -->
+
+## 07 — Code in Motion
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-activity-graph.vercel.app/graph?username=vedikakhochare&bg_color=0D1117&color=A5B4FC&line=818CF8&point=E0E7FF&area=true&area_color=312E81&hide_border=true">
+  <img width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=vedikakhochare&bg_color=FFF8FB&color=A63D70&line=D478A5&point=A63D70&area=true&area_color=F9C5DC&hide_border=true"
+    alt="Contribution Activity Graph">
+</picture>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-dark.svg">
+  <img width="100%"
+    src="https://raw.githubusercontent.com/vedikakhochare/vedikakhochare/output/snake-light.svg"
+    alt="Contribution Snake">
+</picture>
+
+</div>
+
+---
+
+<!-- SECTION 08 : CONTACT -->
+
+## 08 — Let's Build Something Meaningful
+
+<div align="center">
+
+Open to internships, innovative collaborations and opportunities
+in Artificial Intelligence, Data Science and emerging technologies.
+
+<br>
+
+<a href="https://github.com/vedikakhochare">
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://img.shields.io/badge/GITHUB-312E81?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/GITHUB-A63D70?style=for-the-badge&logo=github&logoColor=white"
+    alt="GitHub">
+</picture>
+</a>
+
+<br><br>
+
+<i>✦ From ideas to algorithms, from algorithms to impact. ✦</i>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:818CF8&height=130&section=footer&text=LEARN%20%C2%B7%20BUILD%20%C2%B7%20INNOVATE&fontSize=17&fontColor=E0E7FF&fontAlignY=75">
+  <img width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF8FB,50:F9C5DC,100:D478A5&height=130&section=footer&text=LEARN%20%C2%B7%20BUILD%20%C2%B7%20INNOVATE&fontSize=17&fontColor=54243E&fontAlignY=75"
+    alt="Profile Footer">
+</picture>
+
+</div>
+
